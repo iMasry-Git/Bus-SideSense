@@ -8,7 +8,8 @@
 ---
 ## Live version
 
-bus-sidesense.vercel.app
+[bus-sidesense.vercel.app
+](https://bus-sidesense.vercel.app)
 
 ---
 ## How It Works
